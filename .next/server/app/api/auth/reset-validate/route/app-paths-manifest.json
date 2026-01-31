@@ -1,0 +1,3 @@
+{
+  "/api/auth/reset-validate/route": "app/api/auth/reset-validate/route.js"
+}

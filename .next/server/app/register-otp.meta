@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/register-otp/layout,_N_T_/register-otp/page,_N_T_/register-otp"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/register-otp/__PAGE__",
+    "/register-otp",
+    "/_index",
+    "/_head"
+  ]
+}

@@ -1,0 +1,3 @@
+module.exports=[43425,e=>{"use strict";var r=e.i(26046);let t=new r.Schema({surname:{type:String,required:!0},name:{type:String,required:!0},middlename:{type:String},sex:{type:String,enum:["M","F"],required:!0},height:{type:String,required:!0},dob:{type:Date,required:!0},dateOfExpiry:{type:Date,required:!0},personalIdNumber:{type:String,required:!0,unique:!0},nin:{type:String,required:!0,unique:!0,minlength:7,maxlength:8}},{timestamps:!0}),i=r.models.NIN||(0,r.model)("NIN",t);e.s(["default",0,i])}];
+
+//# sourceMappingURL=models_NIN_ts_9aeb8724._.js.map

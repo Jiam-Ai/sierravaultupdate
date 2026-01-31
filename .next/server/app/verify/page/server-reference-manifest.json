@@ -1,0 +1,20 @@
+{
+  "node": {
+    "406f73c6b3314fd4efb7d0da438e9ae8be95de47b9": {
+      "workers": {
+        "app/verify/page": {
+          "moduleId": 56148,
+          "async": false,
+          "exportedName": "getDocumentById",
+          "filename": "lib/getDocumentById.ts"
+        }
+      },
+      "layer": {
+        "app/verify/page": "rsc"
+      },
+      "exportedName": "getDocumentById",
+      "filename": "lib/getDocumentById.ts"
+    }
+  },
+  "edge": {}
+}

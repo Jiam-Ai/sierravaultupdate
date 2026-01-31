@@ -1,0 +1,171 @@
+[00:00:01.326] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:01.546] Server  LOG      ✓ Ready in 1166ms
+[00:00:07.612] Server  LOG      ○ Compiling / ...
+[00:00:44.318] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:44.829] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:44.829] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:44.829] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769830040418}
+[00:00:54.468] Browser LOG     → Sending to proxy: https://api.allorigins.win/raw?url=https%3A%2F%2Fomegatech-api.dixonomega.tech%2Fapi%2Fai%2FClaude%3...
+[00:00:55.093] Browser ERROR   Fetch failed: {}
+[00:01:51.267] Server  LOG      ✓ Compiled in 109ms
+[00:02:03.662] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:02:04.338] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:02:04.338] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:02:04.338] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769830119922}
+[00:02:08.328] Browser LOG     → Sending to proxy: https://api.allorigins.win/raw?url=https%3A%2F%2Fomegatech-api.dixonomega.tech%2Fapi%2Fai%2Fgpt%3Fqu...
+[00:02:16.173] Browser LOG     ← Status: 200 
+[00:02:16.173] Browser LOG     ← Reply length: 245
+[00:02:44.767] Browser LOG     → Sending to proxy: https://api.allorigins.win/raw?url=https%3A%2F%2Fomegatech-api.dixonomega.tech%2Fapi%2Fai%2Fgpt%3Fqu...
+[00:02:56.975] Browser LOG     ← Status: 200 
+[00:02:57.236] Browser LOG     ← Reply length: 228
+[00:05:16.842] Server  LOG      ✓ Compiled in 189ms
+[00:06:06.686] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:06:07.605] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:06:07.605] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:06:07.605] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769830363184}
+[00:06:12.433] Browser LOG     → Sending to proxy: https://api.allorigins.win/raw?url=https%3A%2F%2Fomegatech-api.dixonomega.tech%2Fapi%2Fai%2Fgpt%3Fqu...
+[00:06:33.742] Browser LOG     ← Status: 200 
+[00:06:33.742] Browser LOG     ← Reply length: 249
+[00:06:33.742] Browser LOG     ← Raw reply: {
+  "statusCode": 200,
+  "results": "Jiam: Hi there! How can I help you today? If you have questions about securing your documents or our features, feel free to ask! 🛡️",
+  "timestamp": "2026-01-31T0
+[00:06:33.742] Browser LOG     ← Parsed JSON: {"attribution":"@Omegatech-01","results":"Jiam: Hi there! How can I help you today? If you have questions about securing your documents or our features, feel free to ask! 🛡️","statusCode":200,"timestamp":"2026-01-31T03:33:08.721Z"}
+[00:06:33.742] Browser LOG     ← Display text: {
+  "statusCode": 200,
+  "results": "Jiam: Hi there! How can I help you today? If you have questions
+[00:08:10.740] Server  LOG      ✓ Compiled in 270ms
+[00:10:33.864] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:10:34.562] Browser WARN    Image with src "http://localhost:3000/african-man-professional-portrait.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[00:10:34.562] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:10:34.562] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:10:34.562] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769830630150}
+[00:10:50.501] Browser LOG     → Sending to proxy: https://api.allorigins.win/raw?url=https%3A%2F%2Fomegatech-api.dixonomega.tech%2Fapi%2Fai%2Fgpt%3Fqu...
+[00:11:11.816] Browser ERROR   Fetch failed: {}
+[00:14:04.122] Server  LOG      ✓ Compiled in 242ms
+[00:14:45.533] Server  LOG      ✓ Compiled in 218ms
+[00:56:53.582] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:56:54.281] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:56:54.281] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:56:54.281] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769833409876}
+[00:56:57.713] Browser LOG     → Sending to backend API...
+[00:56:57.817] Browser LOG     ← Status: 401 Unauthorized
+[00:56:57.818] Browser ERROR   API error: {"error":"Unauthorized"}
+[00:56:57.818] Browser ERROR   Fetch failed: {}
+[00:58:09.240] Server  LOG      ✓ Compiled in 172ms
+[01:13:30.412] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[01:13:31.781] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[01:13:31.781] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[01:13:31.782] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769834407316}
+[01:13:35.824] Browser LOG     → Sending to backend API...
+[01:13:45.104] Browser LOG     ← Status: 200 OK
+[01:13:45.104] Browser LOG     ← Response data: {"attribution":"@Omegatech-01","results":"Jiam: Hi there! How can I assist you today with securing your documents? **Your Documents. Always Safe. Always Verifiable.** 🛡️","statusCode":200,"timestamp":"2026-01-31T04:40:19.863Z"}
+[01:13:45.104] Browser LOG     ← Display text: Jiam: Hi there! How can I assist you today with securing your documents? **Your Documents. Always Sa
+[10:51:54.383] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[10:51:54.753] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[10:51:54.753] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[10:51:54.753] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769869103202}
+[10:52:03.413] Browser LOG     → Sending to backend API...
+[10:52:10.475] Browser LOG     ← Status: 200 OK
+[10:52:10.475] Browser LOG     ← Response data: {"attribution":"@Omegatech-01","results":"Jiam: Hello! How can I assist you today with securing your documents? **Your documents. Always safe. Always verifiable.** 🛡️","statusCode":200,"timestamp":"2026-01-31T14:18:39.499Z"}
+[10:52:10.475] Browser LOG     ← Display text: Jiam: Hello! How can I assist you today with securing your documents? **Your documents. Always safe.
+[10:52:28.303] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769869136744}
+[11:16:54.861] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769870603298}
+[11:17:07.580] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\.next\dev\server\chunks\[root-of-the-server]__90cbdb6f._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.638] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.669] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\.next\dev\server\chunks\node_modules_next_dist_2cbd42e0._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.685] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.697] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.704] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.707] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.711] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.715] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:17:07.729] Server  ERROR   Chat API Error: TypeError: fetch failed
+[11:17:07.740] Browser LOG     → Sending to backend API...
+[11:17:07.848] Browser LOG     ← Status: 500 Internal Server Error
+[11:17:07.848] Browser ERROR   API error: {"error":"Failed to process request","message":"fetch failed"}
+[11:17:07.848] Browser ERROR   Fetch failed: {}
+[11:17:28.948] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[11:17:30.009] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[11:17:30.009] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[11:17:30.009] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769870638462}
+[11:18:01.279] Browser LOG     → Sending to backend API...
+[11:18:08.844] Browser LOG     ← Status: 200 OK
+[11:18:08.845] Browser LOG     ← Response data: {"attribution":"@Omegatech-01","results":"Jiam: Hello! 😊 How can I assist you today with securing your documents? **Your Documents. Always Safe. Always Verifiable.**","statusCode":200,"timestamp":"2026-01-31T14:44:37.751Z"}
+[11:18:08.845] Browser LOG     ← Display text: Jiam: Hello! 😊 How can I assist you today with securing your documents? **Your Documents. Always Sa
+[11:18:23.065] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769870691513}
+[11:56:15.685] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[11:56:16.337] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[11:56:16.337] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[11:56:16.337] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769872964765}
+[11:56:16.337] Browser WARN    Image with src "http://localhost:3000/african-man-professional-portrait.png" has either width or height modified, but not the other. If you use CSS to change the size of your image, also include the styles 'width: "auto"' or 'height: "auto"' to maintain the aspect ratio.
+[11:57:15.129] Browser LOG     → Sending to backend API...
+[11:57:25.690] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\.next\dev\server\chunks\[root-of-the-server]__90cbdb6f._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.704] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\compiled\next-server\app-route-turbo.runtime.dev.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.719] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\.next\dev\server\chunks\node_modules_next_dist_2cbd42e0._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.725] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\base-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.743] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\next-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.749] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\dev\next-dev-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.751] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\trace\trace.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.754] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\lib\router-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.756] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\node_modules\next\dist\server\lib\start-server.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[11:57:25.760] Server  ERROR   Chat API Error: TypeError: fetch failed
+[11:57:25.889] Browser LOG     ← Status: 500 Internal Server Error
+[11:57:25.889] Browser ERROR   API error: {"error":"Failed to process request","message":"fetch failed"}
+[11:57:25.889] Browser ERROR   Fetch failed: {}
+[11:59:41.586] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[11:59:42.996] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[11:59:42.996] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[11:59:42.996] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769873171441}
+[11:59:58.111] Browser LOG     → Sending to backend API...
+[12:00:05.708] Browser LOG     ← Status: 200 OK
+[12:00:05.708] Browser LOG     ← Response data: {"attribution":"@Omegatech-01","results":"Jiam: Hello! 👋 How can I assist you today with securing your documents? **Your Documents. Always Safe. Always Verifiable.**","statusCode":200,"timestamp":"2026-01-31T15:26:34.414Z"}
+[12:00:05.708] Browser LOG     ← Display text: Jiam: Hello! 👋 How can I assist you today with securing your documents? **Your Documents. Always Sa
+[12:00:26.674] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769873215121}
+[12:02:29.119] Server  ERROR   Error: querySrv ETIMEOUT _mongodb._tcp.cluster0.8nbcvye.mongodb.net
+[14:40:53.780] Server  LOG      ✓ Compiled in 395ms
+[14:40:58.102] Server  LOG      ✓ Compiled in 195ms
+[14:41:07.047] Server  LOG      ✓ Compiled in 162ms
+[14:41:13.999] Server  LOG      ✓ Compiled in 148ms
+[14:49:55.479] Server  LOG      ✓ Compiled in 184ms
+[15:01:36.630] Server  LOG      ✓ Compiled in 373ms
+[15:01:46.809] Server  LOG      ✓ Compiled in 187ms
+[15:01:54.008] Server  LOG      ✓ Compiled in 169ms
+[15:02:01.348] Server  LOG      ✓ Compiled in 160ms
+[15:02:11.343] Server  LOG      ✓ Compiled in 402ms
+[15:02:44.031] Server  LOG      ✓ Compiled in 248ms
+[15:22:47.939] Server  LOG      ✓ Compiled in 152ms
+[15:23:08.755] Server  LOG        Reload env: .env.local
+[15:48:46.493] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:48:46.700] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:48:46.700] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[15:48:46.700] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769886915153}
+[15:48:56.674] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:48:56.845] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:48:56.845] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[15:48:56.845] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769886925293}
+[15:49:06.860] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769886935311}
+[15:49:20.906] Browser LOG     → Sending to backend API...
+[15:49:29.027] Browser LOG     ← Status: 200 OK
+[15:49:29.027] Browser LOG     ← Response data: {"attribution":"@Omegatech-01","results":"Jiam: Hello! How can I assist you today? Remember, your documents are **always safe** and **always verifiable** with SierraVault! 🛡️","statusCode":200,"timestamp":"2026-01-31T19:15:56.980Z"}
+[15:49:29.027] Browser LOG     ← Display text: Jiam: Hello! How can I assist you today? Remember, your documents are **always safe** and **always v
+[15:53:44.833] Server  LOG      ✓ Compiled in 255ms
+[15:54:08.511] Browser ERROR   uncaughtError: ReferenceError: Mic is not defined
+[15:54:20.667] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[15:54:20.674] Server  LOG      ✓ Compiled in 161ms
+[15:54:20.921] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\.next\dev\server\chunks\ssr\_2d43e9d9._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[15:54:20.925] Server  ERROR    ⨯ ReferenceError: Mic is not defined
+[15:54:21.289] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:54:22.448] Browser ERROR   uncaughtError: ReferenceError: Mic is not defined
+[15:54:28.109] Server  LOG      ✓ Compiled in 192ms
+[15:54:28.562] Server  ERROR   C:\Users\kamar\Desktop\sierravault-2.0\.next\dev\server\chunks\ssr\[root-of-the-server]__16d772d0._.js: Invalid source map. Only conformant source maps can be used to find the original code. Cause: Error: sourceMapURL could not be parsed
+[15:54:28.563] Server  ERROR    ⨯ ReferenceError: Mic is not defined
+[15:54:28.600] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[15:54:28.974] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:54:29.460] Browser ERROR   uncaughtError: ReferenceError: Mic is not defined
+[15:54:37.395] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[15:54:37.693] Server  LOG      ✓ Compiled in 170ms
+[15:54:37.893] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[15:54:38.449] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[15:54:38.449] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/register","route":"/register"}
+[15:54:38.449] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/register color: rgb(120, 120, 120) color: inherit {"dp":"/register","o":"http://localhost:3000/register","sdkn":"@vercel/analytics/next","sdkv":"1.6.1","sv":"0.1.3","ts":1769887266694}

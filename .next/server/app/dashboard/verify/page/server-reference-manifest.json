@@ -1,0 +1,20 @@
+{
+  "node": {
+    "406f73c6b3314fd4efb7d0da438e9ae8be95de47b9": {
+      "workers": {
+        "app/dashboard/verify/page": {
+          "moduleId": 75254,
+          "async": false,
+          "exportedName": "getDocumentById",
+          "filename": "lib/getDocumentById.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/verify/page": "rsc"
+      },
+      "exportedName": "getDocumentById",
+      "filename": "lib/getDocumentById.ts"
+    }
+  },
+  "edge": {}
+}

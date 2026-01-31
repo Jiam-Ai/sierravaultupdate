@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/gov/layout,_N_T_/gov/verify-otp/layout,_N_T_/gov/verify-otp/page,_N_T_/gov/verify-otp"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/gov/verify-otp/__PAGE__",
+    "/gov/verify-otp",
+    "/gov",
+    "/_index",
+    "/_head"
+  ]
+}

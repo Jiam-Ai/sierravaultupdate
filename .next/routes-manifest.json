@@ -1,0 +1,453 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/api/documents/[id]/view",
+      "regex": "^/api/documents/([^/]+?)/view(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/documents/(?<nxtPid>[^/]+?)/view(?:/)?$"
+    },
+    {
+      "page": "/api/vault/[id]",
+      "regex": "^/api/vault/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/api/vault/(?<nxtPid>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/dashboard/documents/[id]",
+      "regex": "^/dashboard/documents/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPid": "nxtPid"
+      },
+      "namedRegex": "^/dashboard/documents/(?<nxtPid>[^/]+?)(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/about",
+      "regex": "^/about(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/about(?:/)?$"
+    },
+    {
+      "page": "/admin",
+      "regex": "^/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/admin(?:/)?$"
+    },
+    {
+      "page": "/api/admin/seed",
+      "regex": "^/api/admin/seed(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/admin/seed(?:/)?$"
+    },
+    {
+      "page": "/api/auth/login",
+      "regex": "^/api/auth/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/login(?:/)?$"
+    },
+    {
+      "page": "/api/auth/logout",
+      "regex": "^/api/auth/logout(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/logout(?:/)?$"
+    },
+    {
+      "page": "/api/auth/me",
+      "regex": "^/api/auth/me(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/me(?:/)?$"
+    },
+    {
+      "page": "/api/auth/register",
+      "regex": "^/api/auth/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/register(?:/)?$"
+    },
+    {
+      "page": "/api/auth/request-reset",
+      "regex": "^/api/auth/request\\-reset(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/request\\-reset(?:/)?$"
+    },
+    {
+      "page": "/api/auth/reset-final",
+      "regex": "^/api/auth/reset\\-final(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/reset\\-final(?:/)?$"
+    },
+    {
+      "page": "/api/auth/reset-password",
+      "regex": "^/api/auth/reset\\-password(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/reset\\-password(?:/)?$"
+    },
+    {
+      "page": "/api/auth/reset-request",
+      "regex": "^/api/auth/reset\\-request(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/reset\\-request(?:/)?$"
+    },
+    {
+      "page": "/api/auth/reset-validate",
+      "regex": "^/api/auth/reset\\-validate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/reset\\-validate(?:/)?$"
+    },
+    {
+      "page": "/api/auth/step-up",
+      "regex": "^/api/auth/step\\-up(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/auth/step\\-up(?:/)?$"
+    },
+    {
+      "page": "/api/chat",
+      "regex": "^/api/chat(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/chat(?:/)?$"
+    },
+    {
+      "page": "/api/citizen/documents",
+      "regex": "^/api/citizen/documents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/citizen/documents(?:/)?$"
+    },
+    {
+      "page": "/api/citizen/request",
+      "regex": "^/api/citizen/request(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/citizen/request(?:/)?$"
+    },
+    {
+      "page": "/api/documents/request",
+      "regex": "^/api/documents/request(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/documents/request(?:/)?$"
+    },
+    {
+      "page": "/api/documents/upload",
+      "regex": "^/api/documents/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/documents/upload(?:/)?$"
+    },
+    {
+      "page": "/api/gov/issue",
+      "regex": "^/api/gov/issue(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gov/issue(?:/)?$"
+    },
+    {
+      "page": "/api/gov/organizations",
+      "regex": "^/api/gov/organizations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gov/organizations(?:/)?$"
+    },
+    {
+      "page": "/api/gov/requests",
+      "regex": "^/api/gov/requests(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gov/requests(?:/)?$"
+    },
+    {
+      "page": "/api/gov/upload",
+      "regex": "^/api/gov/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gov/upload(?:/)?$"
+    },
+    {
+      "page": "/api/gov/users",
+      "regex": "^/api/gov/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gov/users(?:/)?$"
+    },
+    {
+      "page": "/api/gov/verify",
+      "regex": "^/api/gov/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/gov/verify(?:/)?$"
+    },
+    {
+      "page": "/api/upload",
+      "regex": "^/api/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/upload(?:/)?$"
+    },
+    {
+      "page": "/api/user/add-nin",
+      "regex": "^/api/user/add\\-nin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/user/add\\-nin(?:/)?$"
+    },
+    {
+      "page": "/api/user/change-password",
+      "regex": "^/api/user/change\\-password(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/user/change\\-password(?:/)?$"
+    },
+    {
+      "page": "/api/user/update",
+      "regex": "^/api/user/update(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/user/update(?:/)?$"
+    },
+    {
+      "page": "/api/vault",
+      "regex": "^/api/vault(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/vault(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/dashboard/documents",
+      "regex": "^/dashboard/documents(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/documents(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov",
+      "regex": "^/dashboard/gov(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov/admin",
+      "regex": "^/dashboard/gov/admin(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov/admin(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov/admin/organizations",
+      "regex": "^/dashboard/gov/admin/organizations(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov/admin/organizations(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov/admin/users",
+      "regex": "^/dashboard/gov/admin/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov/admin/users(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov/associate",
+      "regex": "^/dashboard/gov/associate(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov/associate(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov/issue",
+      "regex": "^/dashboard/gov/issue(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov/issue(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov/ministry",
+      "regex": "^/dashboard/gov/ministry(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov/ministry(?:/)?$"
+    },
+    {
+      "page": "/dashboard/gov/verify",
+      "regex": "^/dashboard/gov/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/gov/verify(?:/)?$"
+    },
+    {
+      "page": "/dashboard/me",
+      "regex": "^/dashboard/me(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/me(?:/)?$"
+    },
+    {
+      "page": "/dashboard/request",
+      "regex": "^/dashboard/request(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/request(?:/)?$"
+    },
+    {
+      "page": "/dashboard/settings",
+      "regex": "^/dashboard/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/settings(?:/)?$"
+    },
+    {
+      "page": "/dashboard/upload",
+      "regex": "^/dashboard/upload(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/upload(?:/)?$"
+    },
+    {
+      "page": "/dashboard/verify",
+      "regex": "^/dashboard/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard/verify(?:/)?$"
+    },
+    {
+      "page": "/features",
+      "regex": "^/features(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/features(?:/)?$"
+    },
+    {
+      "page": "/gov/audit",
+      "regex": "^/gov/audit(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/audit(?:/)?$"
+    },
+    {
+      "page": "/gov/dashboard",
+      "regex": "^/gov/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/dashboard(?:/)?$"
+    },
+    {
+      "page": "/gov/help",
+      "regex": "^/gov/help(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/help(?:/)?$"
+    },
+    {
+      "page": "/gov/issue",
+      "regex": "^/gov/issue(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/issue(?:/)?$"
+    },
+    {
+      "page": "/gov/login",
+      "regex": "^/gov/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/login(?:/)?$"
+    },
+    {
+      "page": "/gov/pending",
+      "regex": "^/gov/pending(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/pending(?:/)?$"
+    },
+    {
+      "page": "/gov/roles",
+      "regex": "^/gov/roles(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/roles(?:/)?$"
+    },
+    {
+      "page": "/gov/settings",
+      "regex": "^/gov/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/settings(?:/)?$"
+    },
+    {
+      "page": "/gov/users",
+      "regex": "^/gov/users(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/users(?:/)?$"
+    },
+    {
+      "page": "/gov/verify-otp",
+      "regex": "^/gov/verify\\-otp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/gov/verify\\-otp(?:/)?$"
+    },
+    {
+      "page": "/government",
+      "regex": "^/government(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/government(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/register",
+      "regex": "^/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register(?:/)?$"
+    },
+    {
+      "page": "/register-otp",
+      "regex": "^/register\\-otp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register\\-otp(?:/)?$"
+    },
+    {
+      "page": "/verify",
+      "regex": "^/verify(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/verify(?:/)?$"
+    },
+    {
+      "page": "/verify-otp",
+      "regex": "^/verify\\-otp(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/verify\\-otp(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

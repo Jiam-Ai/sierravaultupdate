@@ -1,0 +1,16 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/gov/layout,_N_T_/gov/dashboard/layout,_N_T_/gov/dashboard/page,_N_T_/gov/dashboard"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/_full",
+    "/gov/dashboard/__PAGE__",
+    "/gov/dashboard",
+    "/gov",
+    "/_index",
+    "/_head"
+  ]
+}
